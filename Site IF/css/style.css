@@ -1,0 +1,166 @@
+/* estilo.css - site do IF Goiano Campus Morrinhos */
+
+/* === TEMA ATUAL: PADRAO (verde com letras Arial pretas) === */
+/*
+Para mudar o tema, troque as cores abaixo conforme o mes:
+
+JULHO     -> body: background-color: blue;
+                body: color: white;
+                body: font-family: "Times New Roman";
+                #cabecalho e #menu: background-color: darkblue;
+
+OUTUBRO   -> body: background-color: hotpink;
+                body: color: white;
+                body: font-family: Arial;
+                #cabecalho e #menu: background-color: deeppink;
+
+NOVEMBRO  -> body: background-color: navy;
+                body: color: yellow;
+                body: font-family: Georgia;
+                #cabecalho e #menu: background-color: #000066;
+
+DEZEMBRO  -> body: background-color: red;
+                body: color: gold;
+                body: font-family: Verdana;
+                #cabecalho e #menu: background-color: darkred;
+*/
+
+body {
+    background-color: green;
+    font-family: Arial;
+    color: black;
+    margin: 0px;
+    padding: 0px;
+}
+
+#cabecalho {
+    background-color: darkgreen;
+    text-align: center;
+    padding: 15px;
+}
+
+#cabecalho h1 {
+    color: white;
+}
+
+#cabecalho p {
+    color: white;
+    font-size: 14px;
+}
+
+#menu {
+    background-color: darkgreen;
+    text-align: center;
+    padding: 8px;
+    border-top: 2px solid white;
+}
+
+#menu a {
+    color: white;
+    text-decoration: none;
+    margin: 4px;
+    padding: 5px 10px;
+    border: 1px solid white;
+    display: inline-block;
+}
+
+#menu a:hover {
+    background-color: green;
+}
+
+#conteudo {
+    background-color: white;
+    margin: 10px;
+    padding: 20px;
+    border: 1px solid darkgreen;
+}
+
+h2 {
+    color: darkgreen;
+    border-bottom: 2px solid green;
+    padding-bottom: 5px;
+}
+
+h3 {
+    color: darkgreen;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 10px;
+}
+
+table th {
+    background-color: green;
+    color: white;
+    padding: 8px;
+    border: 1px solid black;
+    text-align: left;
+}
+
+table td {
+    padding: 8px;
+    border: 1px solid black;
+}
+
+table tr:nth-child(even) {
+    background-color: #d4edda;
+}
+
+.aviso {
+    background-color: #d4edda;
+    border: 1px solid darkgreen;
+    padding: 10px;
+    margin: 10px 0px;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+    width: 350px;
+    padding: 5px;
+    margin-top: 3px;
+    border: 1px solid darkgreen;
+    font-family: Arial;
+    font-size: 13px;
+    display: block;
+}
+
+textarea {
+    height: 100px;
+}
+
+input[type="submit"] {
+    margin-top: 10px;
+    background-color: darkgreen;
+    color: white;
+    padding: 8px 20px;
+    border: none;
+    font-family: Arial;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: green;
+}
+
+#rodape {
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+ul {
+    line-height: 2;
+}
